@@ -37,6 +37,7 @@ Each mark is converted to a grade point, then weighted by the number of weeks it
 You need JDK 11 or later.
 
 ```
+cd CA1/CA1-MemberA
 javac -d build src/CA1/*.java
 java -cp build CA1.InternshipUser
 ```
